@@ -1,0 +1,4 @@
+# ninja log v5
+0	5498	1724656568472667311	/data/J_ly/ESTextSpotter-main/models/ests/ops/build/temp.linux-x86_64-cpython-38/data/J_ly/ESTextSpotter-main/models/ests/ops/src/cpu/ms_deform_attn_cpu.o	2a441ebd422ce140
+0	19024	1724656581992371243	/data/J_ly/ESTextSpotter-main/models/ests/ops/build/temp.linux-x86_64-cpython-38/data/J_ly/ESTextSpotter-main/models/ests/ops/src/cuda/ms_deform_attn_cuda.o	93d241d39bd7a973
+1	26035	1724656588992218169	/data/J_ly/ESTextSpotter-main/models/ests/ops/build/temp.linux-x86_64-cpython-38/data/J_ly/ESTextSpotter-main/models/ests/ops/src/vision.o	f94e154aadad1454
